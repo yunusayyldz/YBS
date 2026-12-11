@@ -1,0 +1,3 @@
+# Nokta ile başlayan klasör ve dosyalar (.git, .gitignore vb.) tarayıcıdan açılmasın.
+# Aksi halde aynı ağdaki biri .git klasörünü indirip tüm kaynak kodu alabilir.
+RedirectMatch 404 /\.
